@@ -6,7 +6,7 @@ This repository contains solutions to TypeScript problems and blog posts on impo
 
 - `solutions.ts` → TypeScript problem solutions
 - `blog-1.md` → `any` vs `unknown` and type narrowing
-- `blog-2.md` → OOP pillars
+- `blog-4.md` → OOP pillars
 - `README.md` → Project overview
 
 ## Technologies Used
